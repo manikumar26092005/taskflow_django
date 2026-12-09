@@ -44,3 +44,7 @@ Visit **http://127.0.0.1:8000/** — you'll land on the login page. Click
 - The "Filter" bar supports search by title, status (pending/completed),
   priority, and category — all via GET params, so filtered views are
   shareable/bookmarkable links.
+
+## Related project
+
+See [TaskFlow](https://github.com/manikumar26092005/Task-flow) for the related task management project and [the engineering portfolio](https://github.com/manikumar26092005/Project) for other work.
